@@ -1,7 +1,7 @@
-MCX + No Anthropic 1.0 (MCXNA1.0)
+MCX + No Anthropic 1.1 (MCXNA1.1)
 No Anthropic / No Claude Edition
 
-SPDX-License-Identifier: LicenseRef-MCXNA-1.0
+SPDX-License-Identifier: LicenseRef-MCXNA-1.1
 
 Copyright (c) 2026 MCXGJKH
 
@@ -14,7 +14,7 @@ Read this License in full before using, copying, modifying, propagating, conveyi
 0. DEFINITIONS
 
 0.1 “This License”
-means MCX + No Anthropic 1.0 (MCXNA1.0), SPDX identifier LicenseRef-MCXNA-1.0.
+means MCX + No Anthropic 1.1 (MCXNA1.1), SPDX identifier LicenseRef-MCXNA-1.1.
 
 0.2 “Licensor”
 means any natural person, legal entity, or other organization that applies this License to its work. Any person may apply this License to a work that it owns or is legally authorized to license, without the prior permission, notice, or authorization of MCXGJKH or any other person. Upon application, that person becomes the Licensor for that work. MCXGJKH is only one of the persons who may adopt this License and does not, by reason of another person’s use of this License, become the licensor, agent, partner, guarantor, or endorser of that other person’s work. If a work has multiple copyright holders, each copyright holder may assert rights as Licensor for that work, but no copyright holder may grant rights beyond those granted by this License.
@@ -22,8 +22,10 @@ means any natural person, legal entity, or other organization that applies this 
 0.2.1 Use, Reproduction, and Distribution of the License Text
 This License text may be freely copied, distributed, displayed, quoted, and used for any work by any person without payment to MCXGJKH, notice to MCXGJKH, or permission from MCXGJKH. This freedom includes use of this License text in software repositories, distribution packages, documentation, websites, model cards, dataset descriptions, and commercial distributions. MCXGJKH does not, by reason of such use, become the licensor of the user’s work and does not assume any warranty, liability, or endorsement with respect to the user’s work. A user should retain its own copyright notice in its work. The line “Copyright (c) 2026 MCXGJKH” at the beginning of this License identifies the source of this License text only and does not mean that MCXGJKH owns copyright in the user’s work.
 
+The freedom granted in this Section 0.2.1 does not include modifying, deleting, replacing, or adding to any provision of this License text. Any person who adopts this License must use the complete, unmodified text of this License. Any License text distributed, displayed, or quoted with a work that adopts this License must be identical to this License text.
+
 0.2.2 Name and Identifier
-The unmodified text of this License may use the name “MCX + No Anthropic 1.0 (MCXNA1.0)” and the SPDX identifier “LicenseRef-MCXNA-1.0”. If any person modifies this License text, the modified text may not continue to use that name or that SPDX identifier and may not claim to be MCXNA1.0. This restriction does not prevent the modifier from publishing the modified text under another name or from using the unmodified text of this License for a work.
+The unmodified text of this License may use the name “MCX + No Anthropic 1.1 (MCXNA1.1)” and the SPDX identifier “LicenseRef-MCXNA-1.1”. If any person modifies this License text, the modified text may not continue to use that name or that SPDX identifier, may not claim to be MCXNA1.1, and may not be used as this License. This restriction does not prevent the modifier from publishing an independent modified text under another name, but that modified text is not this License and does not enjoy any license or protection under this License.
 
 0.3 “Work”
 means the software, source code, object code, documentation, research materials, descriptions, benchmarks, datasets, model weights, checkpoints, configurations, scripts, build files, evaluation tools, prompt templates, synthetic data, fine-tuned weights, adapters, embeddings, and associated files to which the Licensor applies this License. “Work” does not include independent third-party materials that the Licensor expressly identifies as being subject to another license.
@@ -272,11 +274,12 @@ If a Covered Artifact includes a dataset, synthetic corpus, benchmark, model wei
 3.5 License-Chain Preservation
 You must preserve the complete License Chain in the source-code file headers, model cards, dataset descriptions, repository root directories, distribution-package metadata, and network-service interfaces of all Covered Artifacts, including:
 (a) the full text of this License or a stable link;
-(b) the SPDX identifier LicenseRef-MCXNA-1.0;
+(b) the SPDX identifier LicenseRef-MCXNA-1.1;
 (c) the original copyright notices;
 (d) upstream license notices;
 (e) modification descriptions;
-(f) the statement “Source-available, not OSI-approved open source”.
+(f) the statement “Source-available, not OSI-approved open source”;
+(g) the complete, unmodified text of this License.
 
 3.6 Prohibition on License Laundering
 You may not:
@@ -302,7 +305,7 @@ You may not prevent or materially impede a recipient’s ability to obtain Corre
 4.3 License-Chain Files
 Corresponding Source must include:
 (a) the complete text of this License;
-(b) the SPDX identifier LicenseRef-MCXNA-1.0;
+(b) the SPDX identifier LicenseRef-MCXNA-1.1;
 (c) the original copyright notices;
 (d) upstream license texts and notices;
 (e) modification descriptions;
@@ -491,7 +494,7 @@ Headings are for convenience only and do not affect interpretation. “Including
 This License is a source-available custom license. It is not an OSI-approved open source license and does not comply with the Open Source Definition. This License contains an exclusion of specific parties and therefore does not satisfy the Open Source Definition requirement that a license not discriminate against persons or groups.
 
 15.2 SPDX Identifier
-The SPDX identifier for the Work and Covered Artifacts must be LicenseRef-MCXNA-1.0. You may not use AGPL-3.0-only, AGPL-3.0-or-later, GPL-3.0-only, GPL-3.0-or-later, MIT, Apache-2.0, or any other OSI-approved license identifier to describe the Work or a Covered Artifact, unless the material is independent third-party material that does not contain or derive from the Work.
+The SPDX identifier for the Work and Covered Artifacts must be LicenseRef-MCXNA-1.1. You may not use AGPL-3.0-only, AGPL-3.0-or-later, GPL-3.0-only, GPL-3.0-or-later, MIT, Apache-2.0, or any other OSI-approved license identifier to describe the Work or a Covered Artifact, unless the material is independent third-party material that does not contain or derive from the Work.
 
 15.3 Public Statements
 When describing the Work or a Covered Artifact, You must clearly state that it is source-available and is not an OSI-approved open source license. You may not claim, imply, or mislead others into believing that the Work or a Covered Artifact is open source software, an OSI-approved-license work, or a work that complies with the Open Source Definition. You must also state, where applicable, that the Work or Covered Artifact is subject to the No-Anthropic / No-Claude exclusion in Section 2.
