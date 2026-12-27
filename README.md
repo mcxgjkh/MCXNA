@@ -114,15 +114,15 @@
 1. 将未修改的英文标准本复制到你的项目根目录，命名为 `LICENSE`；
 2. 如需中文参考，将中文译本复制为 `LICENSE.zh-CN.md`，并保留“仅供参考、英文为准”的说明；
 3. 不得修改 `LICENSE` 文件的内容；
-4. 在你的源代码文件头、README、模型卡、数据集说明或发行包元数据中标注：
-
-    SPDX-License-Identifier: LicenseRef-MCXNA-1.1
-    License: MCX + No Anthropic 1.1 (MCXNA1.1)
-    Source-available, not OSI-approved open source.
-    This work is subject to the No-Anthropic / No-Claude exclusion in Section 2.
-    Copyright (c) 2026 你的版权持有人名称
-
-5. 保留你自己的版权声明。许可证文本开头的 `Copyright (c) 2026 MCXGJKH` 仅标识许可证文本来源，不表示 MCXGJKH 对你的作品享有版权；
+4. 在你自己作品的源代码文件头、项目 README、模型卡、数据集说明或发行包元数据中标注以下声明；不要写入 `LICENSE` 文件，也不要修改 `LICENSE` 文件：
+   
+      SPDX-License-Identifier: LicenseRef-MCXNA-1.1
+      License: MCX + No Anthropic 1.1 (MCXNA1.1)
+      Source-available, not OSI-approved open source.
+      This work is subject to the No-Anthropic / No-Claude exclusion in Section 2.
+      Copyright (c) 2026 你的姓名或组织名称
+   
+5. 上述 `Copyright (c) 2026` 后的 `你的姓名或组织名称` 须替换为你自己作品的实际版权所有人。 `LICENSE` 文件开头的 `Copyright (c) 2026 MCXGJKH` 必须原样保留，仅标识许可证文本来源，不表示 MCXGJKH 对你的作品享有版权。
 6. 不要将本许可证描述为 OSI 批准的开源许可证。
 
 ---
