@@ -158,9 +158,9 @@
 
 ## 规范链接
 
-- 仓库：https://github.com/mcxgjkh/MXCNA
-- 英文标准本：https://github.com/mcxgjkh/MXCNA/blob/main/LICENSE
-- 中文参考译本：https://github.com/mcxgjkh/MXCNA/blob/main/LICENSE.zh-CN.md
+- 仓库：https://github.com/mcxgjkh/MCXNA
+- 英文标准本：https://github.com/mcxgjkh/MCXNA/blob/main/LICENSE
+- 中文参考译本：https://github.com/mcxgjkh/MCXNA/blob/main/LICENSE.zh-CN.md
 
 ---
 
