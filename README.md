@@ -162,8 +162,6 @@
 - 英文标准本：https://github.com/mcxgjkh/MXCNA/blob/main/LICENSE
 - 中文参考译本：https://github.com/mcxgjkh/MXCNA/blob/main/LICENSE.zh-CN.md
 
-若仓库默认分支不是 `main`，请将上述链接中的 `main` 替换为实际默认分支名。
-
 ---
 
 ## 许可证标识
