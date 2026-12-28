@@ -1,0 +1,22 @@
+{
+  "license_name": "MCX + No Anthropic 1.3 (MCXNA1.3)",
+  "edition": "No Anthropic / No Claude Edition",
+  "license_version": "1.3",
+  "suggested_git_tag": "v1.3",
+  "license_version_designation_date": "2026-12-27",
+  "github_publication_status": "pending; GitHub Release has not been created by this package preparation",
+  "spdx_license_identifier": "LicenseRef-MCXNA-1.3",
+  "spdx_identifier_status": "custom LicenseRef; not an SPDX License List entry",
+  "license_type": "custom source-available license; not OSI-approved and not compliant with the Open Source Definition",
+  "supersedes": "MCXNA 1.2 only for Work releases that expressly apply version 1.3",
+  "authoritative_language": "English",
+  "authoritative_file": "LICENSE",
+  "authoritative_sha256": "98d84df28c2bb776fe0de9db81e596b890a7d8b16f9ffeed756ada6ddbcf0597",
+  "reference_translation_file": "LICENSE.zh-CN.md",
+  "reference_translation_status": "Unofficial Chinese reference translation; the English LICENSE controls",
+  "release_notes_file": "RELEASE_NOTES_v1.3.md",
+  "github_release_body_draft": "GITHUB_RELEASE_BODY_v1.3.md",
+  "copyright_notice": "Copyright (c) 2026 MCXGJKH",
+  "repository": "https://github.com/mcxgjkh/MCXNA",
+  "publication_note": "The date above is the version-designation date stated in the license text. GitHub records the actual publication timestamp when the Release is published."
+}
