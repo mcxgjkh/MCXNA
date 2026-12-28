@@ -12,7 +12,6 @@
 - **英文权威文本：** [`LICENSE`](./LICENSE)
 - **中文参考译本：** [`LICENSE.zh-CN.md`](./LICENSE.zh-CN.md)
 - **详细版本说明：** [`RELEASE_NOTES_v1.3.md`](./RELEASE_NOTES_v1.3.md)
-- **GitHub Release 发布说明草稿：** [`GITHUB_RELEASE_BODY_v1.3.md`](./GITHUB_RELEASE_BODY_v1.3.md)
 - **版本发布清单：** [`RELEASE_MANIFEST.json`](./RELEASE_MANIFEST.json)
 - **英文许可证 SHA-256：** [`LICENSE.sha256`](./LICENSE.sha256)
 
@@ -26,7 +25,7 @@
 |---|---|
 | 许可证名称 | MCX + No Anthropic 1.3（MCXNA1.3） |
 | 版本 | `1.3` |
-| 版本标识 | `v1.3`（Git Tag 建议） |
+| 版本标识 | `v1.3` |
 | 版本别名 | No Anthropic / No Claude Edition |
 | 官方版本指定日期 | 2026-12-27 |
 | 权威语言 | 英文 |
@@ -36,7 +35,7 @@
 | 符合《开源定义》 | 否 |
 | 版权声明 | Copyright (c) 2026 MCXGJKH |
 
-**版本适用规则：** 1.3 版仅对明确选择适用 MCXNA1.3 的作品发布取代 MCXNA1.2。它不会追溯修改、替代或变更此前明确适用 1.2 或其他旧版本的许可授予或作品发布。旧版 Tag 和 Release 应保留，不应移动或删除。
+**版本适用规则：** 1.3 版仅对明确选择适用 MCXNA1.3 的作品发布取代 MCXNA1.2。它不会追溯修改、替代或变更此前明确适用 1.2 或其他旧版本的许可授予或作品发布。
 
 `LicenseRef-MCXNA-1.3` 是 SPDX 文档中使用的自定义许可证引用，不表示 MCXNA1.3 已被 SPDX License List 收录或获得 SPDX、OSI 的审查或认可。若在 SPDX 文档中使用该标识符，应在该 SPDX 文档中按规范声明对应的自定义许可证信息和许可证文本；该引用应在相应 SPDX 文档范围内唯一。
 
@@ -150,9 +149,7 @@ See [link to complete License].
 | 1.0 | `v1.0` | 历史版本 |
 | 1.1 | `v1.1` | 历史版本 |
 | 1.2 | `v1.2` | 1.3 的前一版本 |
-| 1.3 | `v1.3` | 本版；发布时应创建独立 Tag 和 Release |
-
-历史版本的 Tag 和 Release 应保留原指向，不得将旧 Tag 移动到 1.3 的提交。
+| 1.3 | `v1.3` | 本版 |
 
 ## 重要提示
 
@@ -179,5 +176,7 @@ MCXNA1.3 是 source-available 自定义许可证，不是 OSI 批准的开源许
 ---
 
 SPDX-License-Identifier: `LicenseRef-MCXNA-1.3`
+
+本仓库由 `MCXGJKH` 创建并维护。许可证文本及配套文档的起草、审阅与整理过程中，使用了 `DeepSeek V4.1 Flash 1214` 和 `OpenAI GPT-6（ChatGPT）` 作为 AI 辅助工具。此处列示仅用于透明说明 AI 工具的辅助参与，不表示将 AI 工具列为独立的作者、许可方或权利主体。最终文本由 `MCXGJKH` 审核并发布。
 
 Copyright (c) 2026 MCXGJKH
